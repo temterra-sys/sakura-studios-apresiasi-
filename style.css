@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #141116;
+  color: #f7f4f8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: #1f1a24;
+  border: 1px solid rgba(255, 183, 206, 0.22);
+  border-radius: 20px;
+  padding: 24px 20px;
+  text-align: center;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+}
+
+.tag {
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: #ff9ebb;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+h1 {
+  font-size: 24px;
+  line-height: 1.25;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.desc {
+  font-size: 14px;
+  line-height: 1.55;
+  color: #d6cdd9;
+  margin-bottom: 20px;
+}
+
+.qr-box {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 14px;
+  margin: 0 auto 16px;
+  max-width: 300px;
+}
+
+.qr-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  -webkit-touch-callout: default;
+  user-select: auto;
+}
+
+.hint {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #ffd6e2;
+  background: rgba(255, 158, 187, 0.1);
+  border: 1px solid rgba(255, 158, 187, 0.25);
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 14px;
+}
+
+.note {
+  font-size: 12px;
+  line-height: 1.45;
+  color: #a99eb0;
+}
